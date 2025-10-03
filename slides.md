@@ -1,7 +1,7 @@
 ---
 theme: apple-basic
 colorSchema: dark
-background: img/DSCF0459-EDIT.JPG
+background: /img/DSCF0459-EDIT.JPG
 # some information about your slides (markdown enabled)
 title: On Svelte
 info: From a React Developer's Perspective
@@ -12,7 +12,7 @@ transition: slide-left
 mdc: true
 
 layout: intro-image
-image: 'img/DSCF0459-EDIT.jpg'
+image: '/img/DSCF0459-EDIT.jpg'
 hideInToc: true
 ---
 
@@ -54,7 +54,7 @@ hideInToc: true
 
 ::right::
 <div v-click="1">
-  <img src="http://localhost:3030/img/pawel-kadysz-MYxvETrYabg-unsplash.jpg" 
+  <img src="/img/pawel-kadysz-MYxvETrYabg-unsplash.jpg" 
        class="w-full h-[35svh] object-cover" alt="Beer glass" />
   <div class="absolute bottom-10 right-15 text-xs opacity-70">
     Photo by <a href="https://unsplash.com/@pawelkadysz" target="_blank">Pawel Kadysz</a>
@@ -72,7 +72,7 @@ Speaker notes:
 
 ---
 layout: image-right
-image: 'img/hunt-sh.png'
+image: '/img/hunt-sh.png'
 hideInToc: true
 ---
 # About
@@ -103,7 +103,7 @@ This dual competency allows us to understand different business contexts and ada
 
 ---
 layout: image-right
-image: 'img/annie-spratt-kZy1nlnf9Z8-unsplash.webp'
+image: '/img/annie-spratt-kZy1nlnf9Z8-unsplash.webp'
 hideInToc: true
 disabled: true
 ---
@@ -179,7 +179,7 @@ src: ./sections/svelte-outro.md
 
 ---
 layout: image
-image: 'img/DSCF0177.JPG'
+image: '/img/DSCF0177.JPG'
 ---
 
 <div class="flex flex-row items-start justify-center w-full h-full">

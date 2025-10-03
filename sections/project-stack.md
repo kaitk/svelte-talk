@@ -54,57 +54,57 @@ layout: default
 -->
 
 ---
-layout: default
+layout: two-cols
 ---
 
 # The Rest of the Stack
-<div class="grid grid-cols-2 gap-12">
 
-<div class="text-center">
-<div class="flex justify-center items-center mb-2">
-    <img src="https://bun.sh/logo.svg" width="50" height="50" />
-</div>
+
+
+<div class="flex-1 text-center">
+  <img src="https://bun.sh/logo.svg" width="50" height="50" class="mx-auto mb-2" />
+
 <h3>Bun</h3>
-<div v-click="1">
-<ul class="text-sm text-left list-disc list-inside">
-<li>JavaScript runtime (really fast)</li>
-<li>Package manager (npm/pnpm/yarn alternative)</li>
-<li>Bundler & transpiler</li>
-<li>Test runner</li>
-</ul>
-<div class="mt-6 p-1 bg-gray-800 border border-gray-600 rounded">
-<p class="text-xs font-semibold text-yellow-400">Production Readiness:</p>
-<p class="text-xs text-gray-200">• Runtime, bundler, compiler: Excellent ✅</p>
-<p class="text-xs text-gray-200">• Testing: Great (but nuances) ✅*️</p>
-<p class="text-xs text-gray-200">• PostgreSQL driver: Not ready ⚠️</p>
-<p class="text-xs text-gray-200">• S3, etc... : Works but Why? ⚠️</p>
-</div>
-</div>
+
+  <ul class="text-sm text-left list-disc ml-6 mt-4">
+    <li>JavaScript runtime (really fast)</li>
+    <li>Package manager (npm/pnpm/yarn alternative)</li>
+    <li>Bundler & transpiler</li>
+    <li>Test runner</li>
+  </ul>
+
+  <div class="mt-6 p-2 bg-gray-800 border border-gray-600 rounded text-left">
+    <p class="text-xs font-semibold text-yellow-400 mb-1">Production Readiness:</p>
+    <p class="text-xs">• Runtime, bundler, compiler: Excellent ✅</p>
+    <p class="text-xs">• Testing: Great (but nuances) ✅*️</p>
+    <p class="text-xs">• PostgreSQL driver: Not ready ⚠️</p>
+    <p class="text-xs">• S3, etc... : Works but Why? ⚠️</p>
+  </div>
 </div>
 
-<div v-click="2" class="text-center">
-<div class="flex justify-center items-center mb-2">
-    <img src="https://elysiajs.com/assets/elysia.svg" width="50" height="50" />
-</div>
+::right::
+
+<div class="flex-1 text-center pl-5 pt-14">
+  <img src="https://elysiajs.com/assets/elysia.svg" width="50" height="50" class="mx-auto mb-2" />
+
 <h3>Elysia Backend</h3>
-<div v-click="3">
-<ul class="text-sm text-left list-disc list-inside">
-<li>TypeScript-first web framework</li>
-<li>Type-safe API development</li>
-<li>Built for Bun runtime</li>
-<li>High performance HTTP server</li>
-</ul>
-<div class="mt-4 p-1 bg-gray-800 border border-gray-600 rounded">
-<p class="text-xs font-semibold text-green-400">Production Readiness:</p>
-<p class="text-xs text-gray-200">• Core framework: Production ready ✅</p>
-<p class="text-xs text-gray-200">• Extremely fast, *everything* is TypeScript ✅</p>
-<p class="text-xs text-gray-200">• Integration Testing: really good (Eden) ✅</p>
-<p class="text-xs text-gray-200">• Corporate infra level usage: Rather not ❌</p>
-</div>
-</div>
+
+  <ul class="text-sm text-left list-disc ml-6 mt-4">
+    <li>TypeScript-first web framework</li>
+    <li>Type-safe API development</li>
+    <li>Built for Bun runtime</li>
+    <li>High performance HTTP server</li>
+  </ul>
+
+  <div class="mt-4 p-2 bg-gray-800 border border-gray-600 rounded text-left">
+    <p class="text-xs font-semibold text-green-400 mb-1">Production Readiness:</p>
+    <p class="text-xs">• Core framework: Production ready ✅</p>
+    <p class="text-xs">• Extremely fast, *everything* is TypeScript ✅</p>
+    <p class="text-xs">• Integration Testing: really good (Eden) ✅</p>
+    <p class="text-xs">• Corporate infra level usage: Rather not ❌</p>
+  </div>
 </div>
 
-</div>
 
 <!--
 - Set expectations clearly - this keeps audience focused
@@ -140,7 +140,7 @@ FE stack choices shape opinions
 
 <div v-click="3">
 <img 
-   src="http://localhost:3030/img/shadcn-dark.png" 
+   src="/img/shadcn-dark.png" 
    alt="Shadcn UI" 
    class="absolute top-15 right-25 w-96 h-auto mx-auto rounded-lg shadow-md">
 </div>

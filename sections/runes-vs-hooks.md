@@ -1,14 +1,14 @@
 ---
-layout: default
+layout: two-cols
 ---
 
 # Svelte File Structure
 
-<div class="grid grid-cols-2 gap-8">
+
 
 <div>
 
-```svelte {all|1-8|9-15|16-24}
+```svelte {all|1-8|9-15|16-24|all}
 <script lang="ts">
   // Component logic
   let count = $state(0)
@@ -36,7 +36,9 @@ layout: default
 
 </div>
 
-<div class="text-sm">
+::right::
+
+<div class="text-sm pl-15 pt-15">
 
 
 
@@ -58,7 +60,6 @@ layout: default
 
 </div>
 
-</div>
 
 <!--
 [click] Script block - TypeScript support and reactive state
@@ -82,11 +83,12 @@ https://component-party.dev/?f=react-svelte5
 </v-click>
 
 ---
-layout: default
+layout: two-cols
+class: 'text-sm'
 ---
 ## Props & Typescript
 
-<div class="grid grid-cols-2 gap-8">
+
 
 <div>
 
@@ -119,8 +121,8 @@ function Button({
 ```
 
 </div>
-
-<div>
+::right::
+<div class="pl-10 pt-8">
 
 ## Svelte 5
 
@@ -152,7 +154,7 @@ function Button({
 
 </div>
 
-</div>
+
 
 <!--
 [click] Props interface - similar TypeScript definitions
